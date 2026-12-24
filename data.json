@@ -1,12 +1,12 @@
 {
-  "version": "2026-12-23-cartok",
+  "version": "2026-12-24-cartok",
   "market": {
-    "date": "2026-12-23",
-    "metro": 13.235,
-    "regional": 9.319,
+    "date": "2026-12-24",
+    "metro": 13.25,
+    "regional": 9.334,
     "source": "Cartok 공채정보 (자동 수집 · 지역별 실제 할인율 차이 유의)",
     "verifiedAutomated": true,
-    "collectedAt": "2026-12-24T09:00:33+09:00"
+    "collectedAt": "2026-12-24T09:05:36+09:00"
   },
   "regions": {
     "서울": {
@@ -601,6 +601,11 @@
   },
   "history": [
     {
+      "date": "2026-12-24",
+      "metro": 13.25,
+      "regional": 9.334
+    },
+    {
       "date": "2026-12-23",
       "metro": 13.235,
       "regional": 9.319
@@ -744,11 +749,6 @@
       "date": "2026-11-13",
       "metro": 14.665,
       "regional": 10.49
-    },
-    {
-      "date": "2026-11-12",
-      "metro": 14.729,
-      "regional": 10.564
     }
   ]
 }
